@@ -14,7 +14,7 @@ A personal expense tracker, built around a household budget spreadsheet. Runs en
 - Configurations panel (income formula, named values, Needs/Wants/Savings percentages) has explicit **Save** and **Cancel** buttons — nothing changes until you save, so a wrong edit can always be discarded
 - **Export Data** downloads a real `.xlsx` file for the currently viewed month, named with that month and year (e.g. `HisabKitab-March-2026.xlsx`) — built directly in the browser, no server involved. It includes that month's data from **all four modules** in one file: Budget Summary, Budget Detail, Special Expenses, Monthly Balance, and Credit Cards
 - An annual bar chart at the bottom shows that year's month-by-month total spend at a glance (Needs + Wants only — Savings contributions aren't counted as expenditure)
-- A **Cash in Hand** section below the chart tracks Cash Amount and Amount in Bank separately, so you can compare what you actually physically have against the computed Balance figure above (shown there as a "Cash in Hand" line)
+- A **Cash in Hand** section below the chart tracks Cash Amount and Amount in Bank separately, so you can compare what you actually physically have against the computed Balance figure above (shown there as a "Cash in Hand" line, followed by a **Difference** line: `+` amount when Cash in Hand is more than the Balance, `-` amount when it is less — a quick way to spot a mismatch between your entries and the money actually left)
 - **Undo** reverts your most recent change in that module — available in every module, useful for backing out of an incorrect edit right after making it
 
 **2. Special Monthly Expenses**
